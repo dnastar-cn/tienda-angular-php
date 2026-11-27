@@ -1,5 +1,5 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet, RouterLinkWithHref } from '@angular/router';
+import { Component } from '@angular/core';
+import { RouterOutlet, RouterLinkWithHref, Router } from '@angular/router';
 
 @Component({
   imports: [RouterOutlet, RouterLinkWithHref],
@@ -8,5 +8,11 @@ import { RouterOutlet, RouterLinkWithHref } from '@angular/router';
   templateUrl: './app.html',
 })
 export class App {
-  protected readonly title = signal('tienda-angular-php');
+
+  constructor(private router:Router){}
+
+  ngOnInit(){
+    this.router.navigate(["pokemons"])
+  }
+
 }

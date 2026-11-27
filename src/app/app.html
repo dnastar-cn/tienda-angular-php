@@ -1,11 +1,15 @@
 <div class="titulo">
-  Tienda de Cartas Pokemon con Angular+PHP
+  TIENDA DE CARTAS POKEMON CON ANGULAR Y PHP
 </div>
 
 <div>
-  <a routerLink="">Ver Cartas</a>
-  <a routerLink="">Ver Carrito</a>
-  <a href="">Administracion</a>
+  <a routerLink="pokemons">VER POKEMONS</a>
+  &nbsp;&nbsp;
+  <a routerLink="carrito">VER CARRITO</a>
+  &nbsp;&nbsp;
+  <!-- <a href="http://localhost/tienda-angular-php/server/admin/index.php">ADMINISTRACION</a> -->
+  <!-- relativo al base href: vale en local (proxy) y en el hosting -->
+  <a href="server/admin/index.php">ADMINISTRACION</a>
 </div>
 
 <router-outlet></router-outlet>

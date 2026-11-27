@@ -42,3 +42,7 @@ __screenshots__/
 # System files
 .DS_Store
 Thumbs.db
+
+# datos de conexion reales (con contrasenas): no subir
+/server/conexion/datos_conexion.php
+/server/conexion/conexion_hosting.php

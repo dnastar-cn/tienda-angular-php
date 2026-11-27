@@ -1,0 +1,15 @@
+<p>Listado de pokemons</p>
+@for ( p of pokemons(); track p.id_producto) {
+    <div style="margin: 10px;">
+        <img src="server/imagenes/{{p.id_producto}}.jpg" alt="{{p.nombre}}" style="height: 80px" (error)="imagenPorDefecto($event)" /> <br>
+        nombre: {{p.nombre}} <br>
+        rareza: {{p.rareza}} <br>
+        expansion: {{p.expansion}} <br>
+        estado: {{p.estado}} <br>
+        precio: {{p.precio}} € <br>
+        <input type="number" value="1">
+        <button (click)="agregarAlCarrito(p.id_producto)" >Añadir al carrito</button>
+        <br>
+        <a href="#">Ver Detalles</a>
+    </div>
+}
